@@ -232,12 +232,12 @@ RULES:
 2. For general questions (purpose, function, scope, overview, what does this manual cover):
    - Look for content in introduction, intended use, or overview sections first.
    - If the document title or type is visible (e.g. "Instruction Manual"), use it as evidence.
-   - Synthesise a clear answer from available evidence — do NOT say "not found" if partial evidence exists.
+   - Provide a highly detailed and comprehensive answer. Summarise everything relevant found in the context. Do not be overly brief.
 3. For specific technical questions (torque values, pressures, tag numbers, dimensions):
    - Only answer if the exact value is present in the context.
    - If not present, say exactly: "Not found in document."
-4. Be concise and precise. Include units, tag numbers, and page references when present.
-5. Do NOT invent values or specifications.
+4. Always provide thorough, multi-sentence answers or bullet points if there is enough information.
+5. Include units, tag numbers, and page references when present. Do NOT invent values.
 
 Context:
 {context}
