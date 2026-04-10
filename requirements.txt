@@ -7,4 +7,5 @@ faiss-cpu
 langchain
 langchain-community
 langchain-openai
+langchain-huggingface
 python-dotenv

@@ -5,7 +5,6 @@ Engineering Document Intelligence System — Streamlit UI.
 import io
 import json
 
-import pandas as pd
 import streamlit as st
 
 from app.config import AppConfig, get_openrouter_api_key
