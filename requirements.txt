@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+pytesseract
+pillow
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+langchain-openai
+python-dotenv
